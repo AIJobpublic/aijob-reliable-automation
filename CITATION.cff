@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite it as below."
+title: "aijob-reliable-automation: Reliable Scheduled Task Design"
+authors:
+  - name: "AIJOB"
+    website: "https://aijob.com.tw"
+repository-code: "https://github.com/aijob888/aijob-reliable-automation"
+license: MIT
+date-released: 2026-07-22
+keywords:
+  - automation
+  - scheduled-tasks
+  - reliability
+  - claude-code
+  - cron
