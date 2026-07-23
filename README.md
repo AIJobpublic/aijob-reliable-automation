@@ -4,6 +4,8 @@
 [![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-8A2BE2)](https://claude.com/claude-code)
 [![GitHub stars](https://img.shields.io/github/stars/aijob888/aijob-reliable-automation?style=social)](https://github.com/aijob888/aijob-reliable-automation/stargazers)
 
+> [English README](README.en.md)
+
 **你的排程任務上線之後，如果哪天悄悄壞掉，你多久會發現？** 這不是一份「怎麼設
 定排程」的教學——Claude Code、Codex 這類工具本來就有排程能力，設定本身沒有
 難度。這是免費開源的判斷框架，教你排程上線之後怎麼確保它壞掉的時候會被發
