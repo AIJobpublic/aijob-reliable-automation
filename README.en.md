@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Claude Code Skill](https://img.shields.io/badge/Claude%20Code-Skill-8A2BE2)](https://claude.com/claude-code)
-[![GitHub stars](https://img.shields.io/github/stars/aijob888/aijob-reliable-automation?style=social)](https://github.com/aijob888/aijob-reliable-automation/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/AIJobpublic/aijob-reliable-automation?style=social)](https://github.com/AIJobpublic/aijob-reliable-automation/stargazers)
 
 > [繁體中文版 README](README.md)
 
@@ -30,7 +30,7 @@ A scheduled task failure isn't like a normal logic bug: a logic bug usually prod
 ## Install
 
 ```bash
-git clone https://github.com/aijob888/aijob-reliable-automation.git
+git clone https://github.com/AIJobpublic/aijob-reliable-automation.git
 ln -s "$PWD/aijob-reliable-automation" ~/.claude/skills/aijob-reliable-automation
 ```
 
