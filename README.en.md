@@ -26,6 +26,7 @@ A scheduled task failure isn't like a normal logic bug: a logic bug usually prod
 - 🔁 **Idempotency checks**: make sure processing the same record twice doesn't cause duplicate side effects (duplicate notification emails, duplicate charges, etc.).
 - 🎯 **A framework for deciding whether to automate at all**: distinguishes "fully automate," "automate with a review gate," and "don't automate this."
 - ✅ **A stability-verification period before full launch**: passing once isn't the same as running reliably — gives a concrete verification process.
+- 🧯 **Operations and deployment principles after launch** (seven rules distilled from real incidents): detect "ran but didn't finish"; never let a status flag alone trigger a customer-facing message — require evidence; restart long-running daemons through the supervisor (cron/systemd), not an ad-hoc `nohup`; deploy from a fresh checkout of the deploy branch, never from a stale local copy; staging first, production only with explicit human approval; run `whoami` to verify the cloud account before deploying; every fix should look system-wide, not patch one case.
 
 ## Install
 
